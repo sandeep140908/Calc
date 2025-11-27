@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple calculator</title>
+    <link type="text/css" rel="stylesheet" href="./Calc1.css"></link>
+</head>
+<body>
+    <div class="header">Basic calculator</div>
+    <div class="section">
+        <div class="operation-container">
+        <input type="number" id="num1" placeholder="Enter 1st number">
+        <h4>select operator:</h4>
+        <select id="operator">
+            <option value="+">+</option>
+            <option value="-">-</option>
+        </select>
+
+        <input type="number" id="num2" placeholder="Enter 2nd number">
+        <button onclick="calculate()">Result</button>
+        <h3 id="result"></h3>
+        </div>
+
+    </div>
+
+    <div class = "footer" style="background-color: darkgoldenrod;">&copy; - calculator by sandeep | All rights reserved. </div>
+
+    <script src="./Calc1.js"></script>
+
+</body>
+</html>
